@@ -1,5 +1,22 @@
+import { useGSAP } from "@gsap/react";
+import { gsap } from "gsap";
 const GsapTo = () => {
   // TODO: Implement the gsap.to() method
+
+  useGSAP(() => {
+    // Your gsap.to() animation code goes here
+      gsap.to('#blue-box', { 
+        
+        x: 250, 
+        rotation:-1, 
+        yoyo: true,
+        rotation: 360,
+        duration: 2,
+        ease: "bounce.in",
+        
+         });
+  }, []);
+
 
   return (
     <main>
